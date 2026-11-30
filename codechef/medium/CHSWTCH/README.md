@@ -61,12 +61,12 @@ Output
 
 ## Solution
 
-**Language:** Java  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:41:31.301Z  
+**Submitted:** 2026-11-30T13:41:56.713Z  
 
-```java
+```cpp
 import java.util.*;
 import java.lang.*;
 import java.io.*;
