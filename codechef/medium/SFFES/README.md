@@ -72,12 +72,12 @@ A smaller value is not possible. With three stalls spaced at least $4$ meters ap
 
 ## Solution
 
-**Language:** Java  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:42:11.660Z  
+**Submitted:** 2026-11-30T13:44:11.420Z  
 
-```java
+```cpp
 import java.util.*;
 import java.lang.*;
 import java.io.*;
