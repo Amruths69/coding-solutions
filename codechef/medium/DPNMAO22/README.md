@@ -78,12 +78,12 @@ The valid arrangements are:
 
 ## Solution
 
-**Language:** Java  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T13:41:01.959Z  
+**Submitted:** 2026-11-30T13:41:15.208Z  
 
-```java
+```cpp
 import java.util.*;
 import java.lang.*;
 import java.io.*;
