@@ -25,7 +25,7 @@ Explanation: 1 x 2 x 3 x 4 = 24
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T09:49:08.994Z  
+**Submitted:** 2026-12-04T09:50:23.170Z  
 
 ```java
 class Solution {
