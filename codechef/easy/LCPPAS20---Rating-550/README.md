@@ -26,20 +26,22 @@ Output
 
 ## Solution
 
-**Language:** C++  
+**Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T00:17:22.656Z  
+**Submitted:** 2026-12-05T03:33:17.101Z  
 
-```cpp
- #include <iostream>
+```c_cpp
+#include <iostream>
 using namespace std;
 
 int main() {
-	// your code goes here
+    for (int i = 1; i <= 5; i++) {
+        cout << i << " - " << i * i << endl;
+    }
 
+    return 0;
 }
-
 ```
 
 ---
