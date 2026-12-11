@@ -36,9 +36,9 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 52.94%)  
-**Memory:** 44 MB (beats 71.27%)  
-**Submitted:** 2026-11-30T14:58:06.530Z  
+**Runtime:** 5 ms (beats 68.14%)  
+**Memory:** 43.6 MB (beats 93.85%)  
+**Submitted:** 2026-12-11T07:55:30.338Z  
 
 ```java
 class Solution {
