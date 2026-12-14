@@ -101,7 +101,7 @@ The diagonal entries are $1$ but are  **ignored**. Persons $0$ and $1$ both know
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T16:27:55.158Z  
+**Submitted:** 2026-12-14T16:27:30.095Z  
 
 ```java
 import java.util.*;
