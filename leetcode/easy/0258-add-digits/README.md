@@ -8,6 +8,8 @@ Given an integer `num`, repeatedly add all its digits until the result has only 
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -41,29 +43,32 @@ Output: 0
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 97.93%)  
-**Memory:** 42.7 MB (beats 25.49%)  
-**Submitted:** 2026-07-02T03:26:47.223Z  
+**Runtime:** 2 ms (beats 64.74%)  
+**Memory:** 42.3 MB (beats 13.46%)  
+**Submitted:** 2026-12-15T08:27:46.268Z  
 
 ```java
+//dd
+
 class Solution {
     public int addDigits(int num) {
 
-        while (num >= 10) {
+        while(num >= 10) {
 
-            int s = 0;
+            int sum = 0;
 
-            while (num > 0) {
-                s += num % 10;
+            while(num > 0) {
+                sum += num % 10;
                 num /= 10;
             }
 
-            num = s;
+            num = sum;
         }
 
         return num;
     }
 }
+
 ```
 
 ---
