@@ -57,12 +57,12 @@ YES
 
 ## Solution
 
-**Language:** C++  
+**Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-25T16:07:57.183Z  
+**Submitted:** 2026-11-25T16:04:06.662Z  
 
-```cpp
+```java
 import java.util.*;
 import java.lang.*;
 import java.io.*;
